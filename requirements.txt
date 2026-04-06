@@ -1,0 +1,6 @@
+pandas==2.2.0
+numpy
+torch==2.3.0
+scikit-learn
+gradio
+matplotlib
